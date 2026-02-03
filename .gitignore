@@ -1,0 +1,44 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and output (keep structure, ignore contents)
+logs/*.log
+output/*
+my_output/*
+!output/.gitkeep
+!my_output/.gitkeep
+
+# Iterations and audit data
+iterations/
+audit_logs/
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Sample data generated files (keep the generator script)
+# Uncomment if you don't want sample data in repo:
+# sample_data/*.xlsx

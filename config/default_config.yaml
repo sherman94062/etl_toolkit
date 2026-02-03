@@ -1,0 +1,79 @@
+# TecAlliance ETL Toolkit Configuration
+# ======================================
+
+# General settings
+general:
+  log_level: INFO
+  log_to_file: true
+  log_to_console: true
+  output_format: xlsx  # xlsx or csv
+
+# Ingestion settings
+ingestion:
+  encoding_detection: true
+  normalize_columns: true
+  infer_types: true
+  max_rows_preview: 1000
+
+# Cleansing settings
+cleansing:
+  # Make standardization
+  standardize_makes: true
+  custom_make_mappings: {}
+    # Add custom mappings like:
+    # "CUSTOM MAKE": "STANDARD MAKE"
+
+  # Year handling
+  expand_years: true
+  min_valid_year: 1900
+  max_valid_year: 2030
+
+  # Engine parsing
+  parse_engines: true
+  add_engine_columns: true
+
+  # Qualifier extraction
+  extract_qualifiers: true
+  add_qualifier_columns: true
+
+# Mapping settings
+mapping:
+  # VCdb mapping
+  vcdb_enabled: true
+  vcdb_fuzzy_matching: true
+  vcdb_confidence_threshold: 0.6
+
+  # PCdb mapping
+  pcdb_enabled: true
+  pcdb_keyword_matching: true
+
+# Validation settings
+validation:
+  # Required fields
+  required_fields:
+    - Part Number
+    - BaseVehicleID
+
+  # Validation rules
+  check_duplicates: true
+  check_overlaps: true
+  check_basevehicle_ids: true
+  check_part_types: true
+
+# Reporting settings
+reporting:
+  company_name: TecAlliance
+  include_suggestions: true
+  max_issues_per_report: 1000
+
+# Tracking settings
+tracking:
+  enable_iteration_tracking: true
+  enable_audit_logging: true
+  storage_dir: ./iterations
+
+# Performance settings
+performance:
+  batch_size: 10000
+  parallel_processing: false
+  max_workers: 4

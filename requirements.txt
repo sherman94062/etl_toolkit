@@ -1,0 +1,27 @@
+# TecAlliance ETL Toolkit Requirements
+# =====================================
+
+# Core data processing
+pandas>=1.5.0
+numpy>=1.21.0
+openpyxl>=3.0.0  # Excel file support
+
+# File handling
+chardet>=5.0.0  # Encoding detection
+python-dateutil>=2.8.0
+
+# Configuration
+pyyaml>=6.0.0
+
+# Optional: For enhanced features
+# xlrd>=2.0.0  # Legacy Excel support (.xls)
+# xlsxwriter>=3.0.0  # Alternative Excel writer
+# rapidfuzz>=2.0.0  # Fuzzy string matching
+
+# Development/Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Documentation
+# sphinx>=5.0.0
+# sphinx-rtd-theme>=1.0.0
